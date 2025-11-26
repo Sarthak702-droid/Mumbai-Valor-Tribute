@@ -1,24 +1,13 @@
-import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import AnimatedIndianFlag from "@/components/ui/AnimatedIndianFlag";
 
 export default function HeroSection() {
-  const heroBg = PlaceHolderImages.find(p => p.id === 'heroSectionBg');
 
   return (
     <section className="relative flex h-[calc(100vh-5rem)] min-h-[500px] items-center justify-center text-center text-white">
-       {heroBg && (
-         <Image
-          src={heroBg.imageUrl}
-          alt={heroBg.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroBg.imageHint}
-        />
-       )}
+      <AnimatedIndianFlag />
       <div className="absolute inset-0 bg-black/60"></div>
       <div className="relative z-10 flex flex-col items-center p-4 animate-in fade-in slide-in-from-bottom-12 duration-1000 ease-out">
         <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl tracking-tighter text-shadow-lg">
