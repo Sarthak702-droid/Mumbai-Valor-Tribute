@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero1",
+      "description": "Portrait of a brave soldier.",
+      "imageUrl": "https://images.unsplash.com/photo-1730021577251-1b1e57f10aa0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzb2xkaWVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY0MDc2NjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier portrait"
+    },
+    {
+      "id": "hero2",
+      "description": "Portrait of a brave soldier.",
+      "imageUrl": "https://images.unsplash.com/photo-1633350678150-7e6a8b090e25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29sZGllciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDA3NjY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier portrait"
+    },
+    {
+      "id": "hero3",
+      "description": "Portrait of a brave soldier.",
+      "imageUrl": "https://images.unsplash.com/photo-1580711508221-914dc7e7400b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2xkaWVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY0MDc2NjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier portrait"
+    },
+    {
+      "id": "hero4",
+      "description": "Portrait of a brave soldier.",
+      "imageUrl": "https://images.unsplash.com/photo-1633350678150-7e6a8b090e25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29sZGllciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDA3NjY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soldier portrait"
+    },
+    {
+      "id": "gallery1",
+      "description": "Commemorative photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1653877394664-dc08052cc91d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZW1lbWJyYW5jZSUyMG1lbW9yaWFsfGVufDB8fHx8MTc2NDE2NjQ5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "remembrance memorial"
+    },
+    {
+      "id": "gallery2",
+      "description": "Commemorative photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1613476749058-396e8293b521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaXR5JTIwbXVtYmFpfGVufDB8fHx8MTc2NDE2NjQ5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city mumbai"
+    },
+    {
+      "id": "gallery3",
+      "description": "Commemorative photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1600093112291-7b553e3fcb82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbmRpYW4lMjBmbGFnfGVufDB8fHx8MTc2NDE2NjQ5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "indian flag"
+    },
+    {
+      "id": "gallery4",
+      "description": "Commemorative photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1604745372175-27daa24a0a0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FuZGxlJTIwbGlnaHR8ZW58MHx8fHwxNzY0MDQ5MjM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "candle light"
+    },
+    {
+      "id": "gallery5",
+      "description": "Commemorative photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1647962309316-53661be1a406?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb3VyYWdlJTIwdHJpYnV0ZXxlbnwwfHx8fDE3NjQxNjY0OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "courage tribute"
+    },
+    {
+      "id": "gallery6",
+      "description": "Commemorative photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1648991762500-055b3384e2a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZWFjZSUyMGRvdmV8ZW58MHx8fHwxNzY0MTY2NDkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "peace dove"
+    },
+    {
+      "id": "heroSectionBg",
+      "description": "A subtle background image for the hero section.",
+      "imageUrl": "https://images.unsplash.com/photo-1432164245265-ab19a48c3d09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMHBhdHJpb3RpY3xlbnwwfHx8fDE3NjQxNjY0OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract patriotic"
+    }
+  ]
 }
