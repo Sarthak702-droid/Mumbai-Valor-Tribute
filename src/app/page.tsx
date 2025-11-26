@@ -5,6 +5,7 @@ import EventTimeline from "@/components/sections/EventTimeline";
 import PhotoGallery from "@/components/sections/PhotoGallery";
 import GratitudeSection from "@/components/sections/GratitudeSection";
 import Footer from "@/components/layout/Footer";
+import InteractiveMemorial from "@/components/sections/InteractiveMemorial";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <WallOfHeroes />
         <EventTimeline />
         <PhotoGallery />
+        <InteractiveMemorial />
         <GratitudeSection />
       </main>
       <Footer />
