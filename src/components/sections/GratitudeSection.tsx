@@ -1,3 +1,5 @@
+'use client';
+
 import { gratitudeMessages } from "@/lib/data";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
