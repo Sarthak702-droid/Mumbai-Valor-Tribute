@@ -13,29 +13,29 @@ export default function WallOfHeroes() {
     return {
       id: hero.id,
       content: (
-        <Card className="h-full w-full overflow-hidden transition-all duration-300 shadow-xl group">
-          <CardHeader className="p-0">
+        <Card className="h-full w-full flex flex-col overflow-hidden transition-all duration-300 shadow-xl group bg-card">
+          <div className="relative aspect-[4/5] w-full">
             {heroImage && (
-              <div className="aspect-[4/5] relative">
-                 <Image
-                    src={heroImage.imageUrl}
-                    alt={`Portrait of ${hero.name}`}
-                    fill
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    data-ai-hint={heroImage.imageHint}
-                 />
-                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-              </div>
+              <>
+                <Image
+                  src={heroImage.imageUrl}
+                  alt={`Portrait of ${hero.name}`}
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  data-ai-hint={heroImage.imageHint}
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+              </>
             )}
-             <div className="absolute bottom-0 p-4">
-                <CardTitle className="font-headline text-xl text-white">{hero.name}</CardTitle>
-                <CardDescription className="text-primary flex items-center gap-1 text-sm">
-                    <ShieldCheck className="h-4 w-4" />{hero.rank}
-                </CardDescription>
+            <div className="absolute bottom-0 p-4">
+              <CardTitle className="font-headline text-xl text-white">{hero.name}</CardTitle>
+              <CardDescription className="text-primary flex items-center gap-1 text-sm">
+                <ShieldCheck className="h-4 w-4" />{hero.rank}
+              </CardDescription>
             </div>
-          </CardHeader>
-          <CardContent className="p-4 bg-card">
+          </div>
+          <CardContent className="p-4 flex-grow">
             <p className="text-sm text-muted-foreground">{hero.story}</p>
           </CardContent>
         </Card>
