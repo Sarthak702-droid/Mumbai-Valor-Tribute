@@ -21,7 +21,7 @@ export default function WallOfHeroes() {
           {heroes.map((hero, index) => {
             const heroImage = PlaceHolderImages.find(p => p.id === hero.imageId);
             return (
-              <div key={hero.id} className="animate-in fade-in slide-in-from-bottom-12 duration-1000 ease-out" style={{ animationDelay: `${index * 100}ms`}}>
+              <div key={hero.id} className="animate-in fade-in slide-in-from-bottom-10 duration-700" style={{ animationDelay: `${index * 150}ms`}}>
                 <Card className="h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
                   <CardHeader className="p-0">
                     {heroImage && (

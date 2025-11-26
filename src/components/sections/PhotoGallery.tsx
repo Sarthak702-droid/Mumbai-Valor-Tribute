@@ -19,7 +19,7 @@ export default function PhotoGallery() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {galleryImages.map((image, index) => (
-            <div key={image.id} className="animate-in fade-in zoom-in-95 duration-1000" style={{ animationDelay: `${index * 100}ms` }}>
+            <div key={image.id} className="animate-in fade-in zoom-in-95 duration-700" style={{ animationDelay: `${index * 100}ms` }}>
               <Card className="overflow-hidden group">
                 <CardContent className="p-0 aspect-video relative">
                   <Image
