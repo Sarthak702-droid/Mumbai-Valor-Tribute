@@ -31,32 +31,6 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  webpack: (config) => {
-    config.module.rules.push({
-      test: /\.(glb|gltf)$/,
-      use: {
-        loader: 'file-loader',
-        options: {
-          publicPath: '/_next/static/media',
-          outputPath: 'static/media/',
-          name: '[name].[hash].[ext]',
-        },
-      },
-    });
-     config.module.rules.push({
-      test: /\.(png|jpg|jpeg|gif|svg)$/,
-      use: {
-        loader: 'file-loader',
-         options: {
-          publicPath: '/_next/static/media',
-          outputPath: 'static/media/',
-          name: '[name].[hash].[ext]',
-        },
-      },
-    });
-
-    return config;
-  },
 };
 
 export default nextConfig;

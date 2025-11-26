@@ -10,7 +10,6 @@ const navLinks = [
   { href: '#heroes', label: 'Wall of Heroes' },
   { href: '#timeline', label: 'Timeline' },
   { href: '#gallery', label: 'Gallery' },
-  { href: '#memorial', label: 'Memorial' },
   { href: '#gratitude', label: 'Messages' },
 ];
 
