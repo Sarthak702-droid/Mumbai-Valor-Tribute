@@ -1,7 +1,7 @@
 
 'use client';
 import { motion, useMotionValue, useTransform } from 'framer-motion';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 
 interface CardRotateProps {
   children: React.ReactNode;
@@ -54,6 +54,15 @@ export default function Stack({
   sendToBackOnClick = false
 }: StackProps) {
   const [cards, setCards] = useState(cardsData);
+  const [initialRotations, setInitialRotations] = useState<number[]>([]);
+
+  useEffect(() => {
+    // Generate random rotations only on the client
+    if (randomRotation) {
+      setInitialRotations(cardsData.map(() => Math.random() * 16 - 8));
+    }
+  }, [cardsData, randomRotation]);
+
 
   const sendToBack = (id: string | number) => {
     setCards(prev => {
@@ -88,7 +97,7 @@ export default function Stack({
     >
       {cards.map((card, index) => {
         const isTopCard = index === cards.length - 1;
-        const randomRotate = randomRotation ? Math.random() * 16 - 8 : 0;
+        const randomRotate = randomRotation && initialRotations[index] ? initialRotations[index] : 0;
         
         if (isTopCard) {
             return (
