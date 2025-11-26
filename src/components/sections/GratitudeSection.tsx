@@ -4,6 +4,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import GratitudeForm from "./GratitudeForm";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Quote } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 export default function GratitudeSection() {
   return (
@@ -23,8 +24,12 @@ export default function GratitudeSection() {
             <h3 className="font-headline text-2xl mb-6">Messages of Support</h3>
             <ScrollArea className="h-96 pr-4">
               <div className="space-y-4">
-                {gratitudeMessages.map((msg) => (
-                  <Card key={msg.id} className="bg-card">
+                {gratitudeMessages.map((msg, index) => (
+                  <Card 
+                    key={msg.id} 
+                    className="bg-card animate-in fade-in slide-in-from-bottom-5 duration-500"
+                    style={{ animationDelay: `${index * 150}ms` }}
+                  >
                     <CardHeader className="flex flex-row items-center gap-4 space-y-0 pb-2">
                        <Avatar>
                         <AvatarFallback>{msg.name.charAt(0)}</AvatarFallback>
